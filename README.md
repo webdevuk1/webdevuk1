@@ -16,10 +16,15 @@ I build websites for small businesses, plus the admin tools that sit behind them
 | Project | What it is |
 |---|---|
 | [Matty's BBQ](https://mattys-bbq-chop-shop.vercel.app) | Website for a BBQ and chop shop |
-| Qualitree | Client website |
+| [Qualitree](https://qualitree.co.uk) | Client website |
 | Riverline Angling | Client website |
+| [E's Prestige Grooming](https://esprestigegrooming.co.uk) | Client website for a dog groomer in Sandgate |
 | [AudioMerge](https://audiomerge.vercel.app) | Browser tool for merging MP3 files |
 | [BrushBuddy](https://brushbuddy-roan.vercel.app) | Chrome extension · [source](https://github.com/webdevuk1/brushbuddy) |
+| [PineScriptEdge](https://www.pinescriptedge.com) | Sales and member site for TradingView chart tools |
+| [PassBritain](https://passbritain.co.uk) | Life in the UK test practice site |
+| [When's It Due](https://whensitdue.shop) | UK household replacement reminders |
+| [StreamToClip](https://www.streamtoclip.com) | Chrome extension and web app for clipping streams |
 
 ## Tech I use
 
