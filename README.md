@@ -15,20 +15,22 @@ I build websites for small businesses, plus the admin tools that sit behind them
 
 | Project | What it is |
 |---|---|
-| [Matty's BBQ](https://mattys-bbq-chop-shop.vercel.app) | Website for a BBQ and chop shop |
-| [Qualitree](https://qualitree.co.uk) | Client website |
+| [jameshoy.dev](https://www.jameshoy.dev) | My web design studio site · [website](https://www.jameshoy.dev) |
+| [Matty's BBQ](https://mattys-bbq-chop-shop.vercel.app) | Website for a BBQ and chop shop · [website](https://www.mattysbbqchopshop.co.uk) |
+| [Qualitree](https://qualitree.co.uk) | Client website · [website](https://qualitree.co.uk) |
 | Riverline Angling | Client website |
-| [E's Prestige Grooming](https://esprestigegrooming.co.uk) | Client website for a dog groomer in Sandgate |
-| [AudioMerge](https://audiomerge.vercel.app) | Browser tool for merging MP3 files |
+| [E's Prestige Grooming](https://esprestigegrooming.co.uk) | Client website for a dog groomer in Sandgate · [website](https://esprestigegrooming.co.uk) |
+| [AudioMerge](https://audiomerge.vercel.app) | Browser tool for merging MP3 files · [website](https://audiomerge.vercel.app) |
 | [BrushBuddy](https://brushbuddy-roan.vercel.app) | Chrome extension · [source](https://github.com/webdevuk1/brushbuddy) · [website](https://brushbuddy-roan.vercel.app) |
-| [PineScriptEdge](https://www.pinescriptedge.com) | Sales and member site for TradingView chart tools |
-| [PassBritain](https://passbritain.co.uk) | Life in the UK test practice site |
-| [When's It Due](https://whensitdue.shop) | UK household replacement reminders |
-| [StreamToClip](https://www.streamtoclip.com) | Chrome extension and web app for clipping streams |
+| [PineScriptEdge](https://www.pinescriptedge.com) | Sales and member site for TradingView chart tools · [website](https://www.pinescriptedge.com) |
+| [PassBritain](https://passbritain.co.uk) | Life in the UK test practice site · [website](https://passbritain.co.uk) |
+| When's It Due | UK household replacement reminders |
+| StreamToClip | Chrome extension and web app for clipping streams |
+| RelayDesk | Local desktop tool for Cursor-driven batch jobs |
 
 ## Tech I use
 
-JavaScript · TypeScript · React · Vite · Next.js · Node.js · Firebase · MongoDB · React Native · HTML/CSS/Sass · Vercel · Figma
+JavaScript · TypeScript · React · Vite · Next.js · Node.js · Firebase · MongoDB · React Native · HTML/CSS/Sass · Vercel · Figma · Neon · Cloudflare · Stripe · Resend · Tailwind · Electron · Chrome Extensions
 
 ## Need a website?
 
