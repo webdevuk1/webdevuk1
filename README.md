@@ -23,7 +23,6 @@ I build websites for small businesses, plus the admin tools that sit behind them
 | [AudioMerge](https://audiomerge.vercel.app) | Browser tool for merging MP3 files · [website](https://audiomerge.vercel.app) |
 | [BrushBuddy](https://brushbuddy-roan.vercel.app) | Chrome extension · [source](https://github.com/webdevuk1/brushbuddy) · [website](https://brushbuddy-roan.vercel.app) |
 | [PineScriptEdge](https://www.pinescriptedge.com) | Sales and member site for TradingView chart tools · [website](https://www.pinescriptedge.com) |
-| [PassBritain](https://passbritain.co.uk) | Life in the UK test practice site · [website](https://passbritain.co.uk) |
 | When's It Due | UK household replacement reminders |
 | StreamToClip | Chrome extension and web app for clipping streams |
 | RelayDesk | Local desktop tool for Cursor-driven batch jobs |
